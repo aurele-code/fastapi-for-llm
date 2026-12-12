@@ -1,3 +1,9 @@
+# install torch (CPU only, much smaller)
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+
+# install python libraries
+RUN pip install --no-cache-dir --upgrade -r /code/requirements.txt
+
 # start from python base image
 FROM python:3.10
 
